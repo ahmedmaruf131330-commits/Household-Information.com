@@ -1,0 +1,6 @@
+{
+  "name": "Household Information Assistant",
+  "description": "A modern Bengali and English household document assistant with local Tesseract.js OCR for NID cards and Birth Registration Certificates, scan history, dark mode, and Supabase-ready cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
